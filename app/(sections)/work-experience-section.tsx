@@ -4,9 +4,16 @@ import { motion, Variants } from "framer-motion";
 
 const experiences = [
   {
+    company: "DelveInsight Business Research LLP",
+    role: "Frontend Developer",
+    period: "Jan 2026 - Present",
+    description:
+      "Developing and maintaining blog website using Next.js, JavaScript, and Tailwind CSS.",
+  },
+  {
     company: "BITCS",
     role: "Software Engineer Developer",
-    period: "May 2024 - Present",
+    period: "May 2024 - Dec 2025",
     description:
       "Developed and maintained scalable web applications using React, TypeScript, and MUI. Collaborated with designers and backend engineers to deliver seamless user experiences.",
   },
