@@ -11,10 +11,10 @@
   "dependencies": {
     "form-data": "^4.0.4",
     "framer-motion": "^12.23.12",
-    "next": "15.5.2",
+    "next": "^16.1.1",
     "ogl": "^1.0.11",
-    "react": "19.1.0",
-    "react-dom": "19.1.0"
+    "react": "^19.2.3",
+    "react-dom": "^19.2.3"
   },
   "devDependencies": {
     "@eslint/eslintrc": "^3",
